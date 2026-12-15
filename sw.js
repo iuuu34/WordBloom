@@ -1,0 +1,6 @@
+const CACHE = 'wordbloom-v10-core-1';
+const CORE = ['./index.html','./style.css','./script.js','./manifest.json','./icon-192.png','./icon-512.png'];
+self.addEventListener('install', event => {event.waitUntil(caches.open(CACHE).then(async cache=>{await cache.addAll(CORE);try{await cache.add('https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js');}catch(e){}}));});
+self.addEventListener('activate',event=>{event.waitUntil((async()=>{for(const key of await caches.keys())if(key.startsWith('wordbloom-v10-core-')&&key!==CACHE)await caches.delete(key);await self.clients.claim();})());});
+self.addEventListener('message',event=>{if(event.data==='SKIP_WAITING')self.skipWaiting();});
+self.addEventListener('fetch',event=>{if(event.request.method!=='GET')return;const url=new URL(event.request.url);if(event.request.mode==='navigate'&&url.origin===self.location.origin&&url.href.startsWith(self.registration.scope)){event.respondWith(caches.open(CACHE).then(c=>c.match('./index.html')).then(r=>r||fetch(event.request)));return;}if(url.origin===self.location.origin||url.href==='https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js'){event.respondWith(caches.open(CACHE).then(c=>c.match(event.request)).then(r=>r||fetch(event.request)));}});
