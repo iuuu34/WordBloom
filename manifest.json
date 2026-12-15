@@ -2,12 +2,17 @@
   "id": "./",
   "name": "WordBloom",
   "short_name": "WordBloom",
+  "description": "Learn a little. Bloom every day. Learn English with flashcards, quizzes and smart review.",
   "lang": "zh",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
+  "display_override": ["standalone"],
+  "orientation": "any",
   "background_color": "#E3F2FD",
   "theme_color": "#4F87D9",
+  "categories": ["education", "productivity"],
+  "prefer_related_applications": false,
   "icons": [
     {
       "src": "icon-192(3)-1.png",
