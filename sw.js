@@ -1,5 +1,5 @@
-const CACHE = 'wordbloom-v10-core-1';
-const CORE = ['./index.html','./style.css','./script.js','./manifest.json','./icon-192.png','./icon-512.png'];
+const CACHE = 'wordbloom-v10-core-2';
+const CORE = ['./index.html','./style.css','./script.js','./manifest.json','./icon-192(3)-1.png','./icon-512(3).png'];
 self.addEventListener('install', event => {event.waitUntil(caches.open(CACHE).then(async cache=>{await cache.addAll(CORE);try{await cache.add('https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js');}catch(e){}}));});
 self.addEventListener('activate',event=>{event.waitUntil((async()=>{for(const key of await caches.keys())if(key.startsWith('wordbloom-v10-core-')&&key!==CACHE)await caches.delete(key);await self.clients.claim();})());});
 self.addEventListener('message',event=>{if(event.data==='SKIP_WAITING')self.skipWaiting();});
