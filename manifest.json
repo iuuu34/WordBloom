@@ -5,6 +5,7 @@
   "short_name": "WordBloom",
   "description": "Learn a little. Bloom every day. Learn English with flashcards, quizzes and smart review.",
   "lang": "zh",
+  "dir": "ltr",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
@@ -76,6 +77,13 @@
       "sizes": "1086x1448",
       "type": "image/png",
       "form_factor": "narrow"
+    },
+    {
+      "src": "./screenshot-wide.png",
+      "sizes": "1513x1019",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "WordBloom Home Screen"
     }
   ]
 }
