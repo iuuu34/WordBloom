@@ -1,3 +1,4 @@
+
 {
   "id": "./",
   "name": "WordBloom",
@@ -25,6 +26,56 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "./file_0000000009e082078d5d402dd4311ceb.png",
+      "sizes": "1086x1448",
+      "type": "image/png",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "./file_00000000557882119c6fc52aa4bd3541.png",
+      "sizes": "1086x1448",
+      "type": "image/png",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "./file_000000008850821189fb64083e782c16.png",
+      "sizes": "1086x1448",
+      "type": "image/png",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "./file_00000000b28c821199b6046b5aa4b2f1.png",
+      "sizes": "1086x1448",
+      "type": "image/png",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "./file_00000000cf8c821188a028f945f4be3f.png",
+      "sizes": "1086x1448",
+      "type": "image/png",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "./file_00000000ee408211a6b4d64571471609.png",
+      "sizes": "1086x1448",
+      "type": "image/png",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "./file_00000000f9b48207a1ce23a48b24e4b5.png",
+      "sizes": "1086x1448",
+      "type": "image/png",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "./file_00000000ff48821180855fd44e0a3e18.png",
+      "sizes": "1086x1448",
+      "type": "image/png",
+      "form_factor": "narrow"
     }
   ]
 }
