@@ -2,7 +2,7 @@
 // WordBloom V10.0
 // Service Worker - Cache V4
 
-const CACHE = 'wordbloom-v10-core-4';
+const CACHE = 'wordbloom-v10-core-5';
 
 const CORE = [
   './index.html',
