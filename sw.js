@@ -1,8 +1,8 @@
 
-// WordBloom V10.0
-// Service Worker - Cache V4
+// WordBloom V11.0
+// Service Worker - Cache V2
 
-const CACHE = 'wordbloom-v10-core-6';
+const CACHE = 'wordbloom-v11-core-2';
 
 const CORE = [
   './index.html',
@@ -35,7 +35,7 @@ self.addEventListener('activate', event => {
   event.waitUntil((async () => {
     for (const key of await caches.keys()) {
       if (
-        key.startsWith('wordbloom-v10-core-') &&
+        (key.startsWith('wordbloom-v10-core-') || key.startsWith('wordbloom-v11-core-')) &&
         key !== CACHE
       ) {
         await caches.delete(key);

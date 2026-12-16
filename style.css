@@ -442,10 +442,6 @@ button svg {
   margin: 18px 0 8px;
 }
 
-#malay {
-  font-size: 1.125rem;
-}
-
 .card-back hr {
   width: 100%;
   border: none;
@@ -1002,3 +998,15 @@ input,select {background:var(--surface);color:var(--text);}
 :root[data-mode="dark"] .progress {background:#475569;}
 :root[data-mode="dark"] .blue-progress > div {background:var(--gradient);}
 .goal,.card-back,.primary {color:#fff;}
+
+/* V11.0: uniform light-blue flashcards in every theme */
+.flip-card .card-front,
+.flip-card .card-back {
+  background: #E3F2FD;
+  color: #315D92;
+}
+.flip-card .card-front small,
+.flip-card #phonetic { color: #315D92; }
+.flip-card #wordType,
+.flip-card .sound-button { background: #D0E7FA; color: #315D92; }
+.flip-card .card-back hr { border-top-color: #A3C6EA; }

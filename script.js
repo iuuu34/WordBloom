@@ -1,6 +1,6 @@
 
 // ==========================
-// WordBloom V10.0
+// WordBloom V11.0
 // ==========================
 
 const $ = id => document.getElementById(id);
@@ -23,7 +23,7 @@ const words = [
     phonetic: "/əˈtʃiːv/",
     type: "verb · 动词",
     chinese: "实现；达成",
-    malay: "Mencapai",
+
     example: "You can achieve your goals.",
     translation: "你可以实现自己的目标。"
   },
@@ -33,7 +33,7 @@ const words = [
     phonetic: "/ˈkɒnfɪdəns/",
     type: "noun · 名词",
     chinese: "自信",
-    malay: "Keyakinan",
+
     example: "She speaks with confidence.",
     translation: "她充满自信地说话。"
   },
@@ -43,7 +43,7 @@ const words = [
     phonetic: "/ɪmˈpruːv/",
     type: "verb · 动词",
     chinese: "改善；提高",
-    malay: "Meningkatkan",
+
     example: "I want to improve my English.",
     translation: "我想提高我的英语水平。"
   },
@@ -53,7 +53,7 @@ const words = [
     phonetic: "/ˌpɜːsɪˈvɪərəns/",
     type: "noun · 名词",
     chinese: "坚持不懈",
-    malay: "Ketabahan",
+
     example: "Perseverance helps us succeed.",
     translation: "坚持不懈帮助我们取得成功。"
   },
@@ -63,7 +63,7 @@ const words = [
     phonetic: "/ˌɒpəˈtjuːnəti/",
     type: "noun · 名词",
     chinese: "机会",
-    malay: "Peluang",
+
     example: "This is a great opportunity.",
     translation: "这是一个很好的机会。"
   },
@@ -73,7 +73,7 @@ const words = [
     phonetic: "/ˈnɒlɪdʒ/",
     type: "noun · 名词",
     chinese: "知识",
-    malay: "Pengetahuan",
+
     example: "Reading increases our knowledge.",
     translation: "阅读增加我们的知识。"
   },
@@ -83,7 +83,7 @@ const words = [
     phonetic: "/ˈtʃælɪndʒ/",
     type: "noun · 名词",
     chinese: "挑战",
-    malay: "Cabaran",
+
     example: "Learning English is a challenge.",
     translation: "学习英语是一项挑战。"
   },
@@ -93,7 +93,7 @@ const words = [
     phonetic: "/rɪˈspɒnsəbl/",
     type: "adjective · 形容词",
     chinese: "负责任的",
-    malay: "Bertanggungjawab",
+
     example: "We should be responsible students.",
     translation: "我们应该成为负责任的学生。"
   },
@@ -103,7 +103,7 @@ const words = [
     phonetic: "/kriˈeɪtɪv/",
     type: "adjective · 形容词",
     chinese: "有创意的",
-    malay: "Kreatif",
+
     example: "She has many creative ideas.",
     translation: "她有许多有创意的想法。"
   },
@@ -113,7 +113,7 @@ const words = [
     phonetic: "/ɪnˈvaɪrənmənt/",
     type: "noun · 名词",
     chinese: "环境",
-    malay: "Alam sekitar",
+
     example: "We must protect the environment.",
     translation: "我们必须保护环境。"
   },
@@ -123,7 +123,7 @@ const words = [
     phonetic: "/ˈefət/",
     type: "noun · 名词",
     chinese: "努力",
-    malay: "Usaha",
+
     example: "Success requires effort.",
     translation: "成功需要努力。"
   },
@@ -133,7 +133,7 @@ const words = [
     phonetic: "/ˈbenɪfɪt/",
     type: "noun · 名词",
     chinese: "好处；益处",
-    malay: "Faedah",
+
     example: "Reading has many benefits.",
     translation: "阅读有许多好处。"
   },
@@ -143,7 +143,7 @@ const words = [
     phonetic: "/ɪnˈkʌrɪdʒ/",
     type: "verb · 动词",
     chinese: "鼓励",
-    malay: "Menggalakkan",
+
     example: "Teachers encourage students to learn.",
     translation: "老师鼓励学生学习。"
   },
@@ -153,7 +153,7 @@ const words = [
     phonetic: "/dɪˈveləp/",
     type: "verb · 动词",
     chinese: "发展；培养",
-    malay: "Membangunkan",
+
     example: "We should develop good habits.",
     translation: "我们应该培养良好的习惯。"
   },
@@ -163,7 +163,7 @@ const words = [
     phonetic: "/ɪmˈpɔːtənt/",
     type: "adjective · 形容词",
     chinese: "重要的",
-    malay: "Penting",
+
     example: "Education is important.",
     translation: "教育是重要的。"
   },
@@ -173,7 +173,7 @@ const words = [
     phonetic: "/kəˈmjuːnɪkeɪt/",
     type: "verb · 动词",
     chinese: "沟通；交流",
-    malay: "Berkomunikasi",
+
     example: "We communicate with our friends.",
     translation: "我们与朋友交流。"
   },
@@ -183,7 +183,7 @@ const words = [
     phonetic: "/ɪkˈspɪəriəns/",
     type: "noun · 名词",
     chinese: "经验；经历",
-    malay: "Pengalaman",
+
     example: "It was a wonderful experience.",
     translation: "那是一次美好的经历。"
   },
@@ -193,7 +193,7 @@ const words = [
     phonetic: "/səkˈses/",
     type: "noun · 名词",
     chinese: "成功",
-    malay: "Kejayaan",
+
     example: "Good habits lead to success.",
     translation: "良好的习惯带来成功。"
   },
@@ -203,7 +203,7 @@ const words = [
     phonetic: "/ˈpeɪʃnt/",
     type: "adjective · 形容词",
     chinese: "有耐心的",
-    malay: "Sabar",
+
     example: "Be patient when learning.",
     translation: "学习时要有耐心。"
   },
@@ -213,7 +213,7 @@ const words = [
     phonetic: "/ˌɪndɪˈpendənt/",
     type: "adjective · 形容词",
     chinese: "独立的",
-    malay: "Berdikari",
+
     example: "We should learn to be independent.",
     translation: "我们应该学会独立。"
   }
@@ -243,7 +243,7 @@ let quizAttempts = 0;
 let toastTimer;
 let activeSpeech = null;
 
-const STORAGE_KEY = "wordbloom-v10";
+const STORAGE_KEY = "wordbloom-v11";
 const baseCount = words.length;
 let history = {};
 let srs = Object.create(null);
@@ -283,11 +283,12 @@ function loadRecords() {
 
   try {
 
-    // 优先读取V10.0记录
+    // 优先读取V11.0记录，再兼容V10.0
     // 同一储存环境下尝试读取V5.0
 
     const raw =
       localStorage.getItem(STORAGE_KEY) ||
+      localStorage.getItem("wordbloom-v10") ||
       localStorage.getItem("wordbloom-v9") ||
       localStorage.getItem("wordbloom-v8") ||
       localStorage.getItem("wordbloom-v7") ||
@@ -302,7 +303,7 @@ function loadRecords() {
     if (saved.history && typeof saved.history === "object") history = saved.history;
     if (Array.isArray(saved.customWords)) {
       saved.customWords.forEach(item => {
-        if (item && ["word","phonetic","type","chinese","malay","example","translation"].every(k => typeof item[k] === "string") && item.word.trim() && item.chinese.trim() && !words.some(w => w.word.toLowerCase() === item.word.toLowerCase())) words.push(item);
+        if (item && ["word","phonetic","type","chinese","example","translation"].every(k => typeof item[k] === "string") && item.word.trim() && item.chinese.trim() && !words.some(w => w.word.toLowerCase() === item.word.toLowerCase())) words.push(Object.fromEntries(Object.entries(item).filter(([key]) => key !== "malay")));
       });
     }
     if (saved.date && saved.records && !(saved.date in history)) history[saved.date] = Object.keys(saved.records).length;
@@ -577,7 +578,7 @@ function displayWord() {
 
   $("chinese").textContent = item.chinese;
 
-  $("malay").textContent = item.malay;
+
 
   $("example").textContent = item.example;
 
@@ -1135,8 +1136,7 @@ function renderVocabulary() {
 
     [
       item.word,
-      item.chinese,
-      item.malay
+      item.chinese
     ].some(value =>
       value.toLowerCase().includes(keyword)
     )
@@ -1174,7 +1174,7 @@ function renderVocabulary() {
     const meaning = document.createElement("p");
 
     meaning.textContent =
-      item.chinese + " · " + item.malay;
+      item.chinese;
 
     info.append(title, phonetic, meaning);
 
@@ -1213,7 +1213,7 @@ function renderVocabulary() {
 
 
 // ==========================
-// V10.0 单词测试系统
+// V11.0 单词测试系统
 // ==========================
 
 const QUIZ_LENGTH = 10;
@@ -1762,12 +1762,12 @@ document.addEventListener(
 
 
 // ==========================
-// 启动 WordBloom V10.0
+// 启动 WordBloom V11.0
 // ==========================
 
 
 // V7 自定义单词管理
-const customFields = {word:"customWord",phonetic:"customPhonetic",type:"customType",chinese:"customChinese",malay:"customMalay",example:"customExample",translation:"customTranslation"};
+const customFields = {word:"customWord",phonetic:"customPhonetic",type:"customType",chinese:"customChinese",example:"customExample",translation:"customTranslation"};
 function editCustom(name = null) {
   editingWord = name;
   const item = words.find(w => w.word === name);
@@ -1823,7 +1823,7 @@ function renderSmart() {
  words.forEach(w=>{const st=statusOf(w.word);const row=document.createElement("div");row.className="word-list-item";row.textContent=w.word+" · Lv."+st.level+" · "+st.due;list.append(row);});
 }
 function startSmart(){checkDate();smartQueue=shuffleArray(dueWords().map(w=>w.word));showSmart();}
-function showSmart(){const w=words.find(w=>w.word===smartQueue[0]);$("smartSession").hidden=!w;if(!w){showToast("本轮复习完成");return;}$("smartWord").textContent=w.word;$("smartLevel").textContent="Lv."+statusOf(w.word).level+" · 剩余 "+smartQueue.length;$("smartMeaning").textContent=[w.chinese,w.malay,w.example,w.translation].filter(Boolean).join(" · ");$("smartMeaning").hidden=true;$("smartRatings").hidden=true;}
+function showSmart(){const w=words.find(w=>w.word===smartQueue[0]);$("smartSession").hidden=!w;if(!w){showToast("本轮复习完成");return;}$("smartWord").textContent=w.word;$("smartLevel").textContent="Lv."+statusOf(w.word).level+" · 剩余 "+smartQueue.length;$("smartMeaning").textContent=[w.chinese,w.example,w.translation].filter(Boolean).join(" · ");$("smartMeaning").hidden=true;$("smartRatings").hidden=true;}
 function revealSmart(){ $("smartMeaning").hidden=false;$("smartRatings").hidden=false; }
 function rateSmart(r){if(!smartQueue.length||$("smartRatings").hidden)return;checkDate();stopSpeech();const name=smartQueue.shift();const old=statusOf(name).level;const level=r===0?0:r===1?Math.max(1,old):Math.min(5,old+(r===2?1:2));srs[name]={level,due:dateAfter(r===1?1:intervals[level])};records[name]=r>=2;if(r<2)addReviewWord(name);else removeReviewWord(name);saveRecords();updateProgress();showSmart();}
 

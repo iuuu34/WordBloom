@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport"
     content="width=device-width, initial-scale=1.0">
-  <title>WordBloom V10.0</title>
+  <title>WordBloom V11.0</title>
   <link rel="stylesheet" href="style.css">
   <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
   <link rel="manifest" href="manifest.json">
@@ -151,10 +151,9 @@
         <div class="card-face card-back"
           onclick="showMeaning()">
 
-          <small>CHINESE & MALAY</small>
+          <small>CHINESE</small>
 
           <h2 id="chinese"></h2>
-          <p id="malay"></p>
 
           <hr>
 
@@ -379,7 +378,7 @@
 
     <input class="search-input"
       id="searchWord"
-      placeholder="搜索英文、华文或马来文"
+      placeholder="搜索英文或华文"
       oninput="renderVocabulary()">
 
     <button class="primary" onclick="editCustom()">＋ 添加单词</button>
@@ -389,7 +388,6 @@
       <label>音标<input id="customPhonetic" maxlength="100"></label>
       <label>词性<input id="customType" maxlength="80"></label>
       <label>华文意思<input id="customChinese" required maxlength="150"></label>
-      <label>马来文意思<input id="customMalay" maxlength="150"></label>
       <label>英文例句<input id="customExample" maxlength="300"></label>
       <label>例句翻译<input id="customTranslation" maxlength="300"></label>
       <button class="primary" type="submit">保存单词</button>
@@ -542,7 +540,7 @@
 <!-- 关于应用结束 -->
 
     <div class="white-card center">
-      <h3>WordBloom V10.0</h3>
+      <h3>WordBloom V11.0</h3>
       <p id="pwaStatus" role="status">正在检查离线支持…</p>
       <button id="installApp" class="primary" hidden>安装 WordBloom</button>
       <p id="installHint">可在浏览器菜单中寻找安装应用或添加到主屏幕。</p>
